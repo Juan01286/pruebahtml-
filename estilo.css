@@ -1,0 +1,18 @@
+header {
+    text-align: center;
+ background-color: black;
+ color: #e8dede;
+
+}
+main {
+    background-color: #e8dede;
+    color: black;
+    padding: 20px;
+    align-items: center;
+}
+.dedman {
+    background-color: #2b9a93;
+}
+*{
+    background-color: #2b9a93;
+}
